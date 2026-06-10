@@ -1,0 +1,376 @@
+/* ===== BASE ===== */
+html {
+  box-sizing: border-box;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #0a0a12;
+  overflow: hidden;
+}
+
+/* ===== PARTICLE CANVAS BACKGROUND ===== */
+#particles-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* ===== AUDIO ===== */
+.song {
+  visibility: hidden;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+  height: 100vh;
+  margin: 0 auto;
+  overflow: hidden;
+  position: relative;
+  text-align: center;
+  visibility: hidden;
+  width: 100vw;
+  z-index: 1;
+}
+
+.container > div {
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: 20vh;
+}
+
+/* ===== SECTION 1 - Greeting ===== */
+.one {
+  font-size: 4.5rem;
+  color: #fff;
+  text-shadow: 0 0 30px rgba(255,105,180,0.4);
+}
+
+.wave-emoji {
+  display: inline-block;
+  font-size: 3rem;
+  margin-left: 8px;
+}
+
+.two {
+  font-size: 1.2rem;
+  font-weight: lighter;
+  color: rgba(255,255,255,0.8);
+}
+
+/* ===== SECTION 2 ===== */
+.three {
+  font-size: 3rem;
+  color: #fff;
+}
+
+/* ===== SECTION 3 - Chat Bubble ===== */
+.four .text-box {
+  border: 2px solid rgba(255,255,255,0.25);
+  border-radius: 16px;
+  margin: 0 auto;
+  padding: 16px;
+  position: relative;
+  width: 600px;
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(8px);
+}
+
+.text-box p {
+  margin: 0;
+  text-align: left;
+  color: #fff;
+}
+
+.text-box span {
+  visibility: hidden;
+}
+
+.text-box .fake-btn {
+  background-color: rgb(21, 161, 237);
+  border-radius: 8px;
+  bottom: -50px;
+  color: #fff;
+  padding: .5rem 1rem;
+  position: absolute;
+  right: 5px;
+  font-weight: 600;
+}
+
+/* ===== SECTION 4 - Transition Phrases ===== */
+.five p {
+  font-size: 2rem;
+  left: 0;
+  position: absolute;
+  right: 0;
+  color: #fff;
+}
+
+.idea-3 strong {
+  border-radius: 6px;
+  display: inline-block;
+  padding: 3px 5px;
+}
+
+.five .idea-5 {
+  font-size: 4rem;
+}
+
+.idea-5 span, .idea-6 span, .wish-hbd span {
+  display: inline-block;
+}
+
+.idea-6 span {
+  font-size: 15rem;
+  color: #fff;
+}
+
+/* ===== SECTION 5 - Profile ===== */
+.six {
+  position: relative;
+  top: 10vh;
+  z-index: 1;
+}
+
+.six img {
+  display: inline-block;
+  height: 350px;
+  max-width: 100%;
+}
+
+.six .hat {
+  left: 41.5%;
+  position: absolute;
+  top: -35%;
+  width: 80px;
+}
+
+.wish-hbd {
+  font-size: 3em;
+  margin: 0;
+  text-transform: uppercase;
+  font-family: 'Dancing Script', cursive;
+  color: #ff69b4;
+  text-shadow: 0 0 20px rgba(255,105,180,0.5);
+}
+
+.wish h5 {
+  font-size: 2rem;
+  font-weight: lighter;
+  margin: 10px 0 0;
+  color: rgba(255,255,255,0.85);
+}
+
+/* ===== BALLOONS ===== */
+.baloons img {
+  display: inline-block;
+  position: absolute;
+}
+
+.baloons img:nth-child(even) {
+  left: -10%;
+}
+
+.baloons img:nth-child(odd) {
+  right: -10%;
+}
+
+.baloons img:nth-child(3n + 0) {
+  left: 30%;
+}
+
+.seven, .eight {
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  width: 100vw;
+}
+
+.eight svg {
+  left: 0;
+  position: absolute;
+  top: 0;
+  visibility: hidden;
+  width: 25px;
+  z-index: -1;
+}
+
+.eight svg:nth-child(1) { fill: #bd6ecf; left: 5vw;  top: 7vh;  }
+.eight svg:nth-child(2) { fill: #7dd175; left: 35vw; top: 23vh; }
+.eight svg:nth-child(3) { fill: #349d8b; left: 23vw; top: 33vh; }
+.eight svg:nth-child(4) { fill: #347a9d; left: 57vw; top: 43vh; }
+.eight svg:nth-child(5) { fill: #c66053; left: 7vw;  top: 68vh; }
+.eight svg:nth-child(6) { fill: #bfaa40; left: 77vw; top: 42vh; }
+.eight svg:nth-child(7) { fill: #e3bae8; left: 83vw; top: 68vh; }
+.eight svg:nth-child(8) { fill: #8762cb; left: 37vw; top: 86vh; }
+.eight svg:nth-child(9) { fill: #9a90da; left: 87vw; top: 94vh; }
+
+/* ===== NEW: SECTION 6 - MEMORY LANE / PHOTO GALLERY ===== */
+.ten {
+  top: 8vh;
+  padding: 0 20px;
+}
+
+.memory-intro {
+  font-size: 1.8rem;
+  color: rgba(255,255,255,0.9);
+  font-style: italic;
+  margin-bottom: 2rem;
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.4rem;
+}
+
+.photo-gallery {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  position: relative;
+}
+
+.photo-card {
+  opacity: 0;
+  transform: scale(1.6);
+  border-radius: 16px;
+  overflow: hidden;
+  width: 160px;
+  height: 190px;
+  flex-shrink: 0;
+  /* polaroid effect */
+  background: #fff;
+  padding: 8px 8px 36px 8px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5), 0 2px 8px rgba(0,0,0,0.3);
+  /* slight tilt per card for natural feel */
+}
+
+.photo-card-1 { transform: scale(1.6) rotate(-3deg); }
+.photo-card-2 { transform: scale(1.6) rotate(2deg);  }
+.photo-card-3 { transform: scale(1.6) rotate(-1.5deg); }
+.photo-card-4 { transform: scale(1.6) rotate(3deg);  }
+.photo-card-5 { transform: scale(1.6) rotate(-2deg); }
+
+.photo-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.photo-card img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+
+.photo-caption {
+  font-size: 11px;
+  color: #444;
+  margin: 6px 0 0;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+/* hover tilt effect */
+.photo-card:hover {
+  transform: scale(1.05) rotate(0deg) !important;
+  transition: transform 0.3s ease;
+  z-index: 10;
+}
+
+/* ===== SECTION 7 - Closing ===== */
+.closing-quote {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2rem;
+  color: #ff69b4;
+  margin-bottom: 2rem;
+  opacity: 0;
+  font-weight: 700;
+}
+
+.nine p {
+  font-size: 2rem;
+  font-weight: lighter;
+  color: rgba(255,255,255,0.85);
+}
+
+#replay {
+  cursor: pointer;
+  z-index: 3;
+  color: #87ceeb;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  transition: color 0.2s;
+}
+
+#replay:hover {
+  color: #ff69b4;
+}
+
+/* ===== MEDIA QUERIES ===== */
+@media screen and (max-height: 1000px) {
+  .six .hat { left: 40%; }
+}
+@media screen and (max-height: 800px) {
+  .six .hat { left: 37%; }
+}
+@media screen and (max-height: 700px) {
+  .six .hat { left: 32%; }
+}
+@media screen and (max-height: 850px) and (max-width: 450px) {
+  .six .hat { left: 32%; }
+}
+
+@media screen and (max-width: 600px) {
+  .container {
+    width: 100%;
+  }
+  .four .text-box {
+    width: 90%;
+  }
+  .text-box .fake-btn {
+    bottom: -38px;
+    right: 5px;
+  }
+  .idea-5 span {
+    display: block;
+  }
+  .idea-6 span {
+    font-size: 10rem;
+  }
+  .six .hat {
+    width: 50px;
+  }
+  .wish-hbd {
+    font-size: 2.2em;
+  }
+  .wish h5 {
+    font-size: 1.4rem;
+  }
+  .nine p {
+    font-size: 1.5rem;
+  }
+  .photo-card {
+    width: 120px;
+    height: 150px;
+  }
+  .photo-card img {
+    height: 95px;
+  }
+  .memory-intro {
+    font-size: 1.8rem;
+  }
+}
